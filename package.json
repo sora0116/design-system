@@ -1,0 +1,14 @@
+{
+  "name": "monochrome-design-system",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build:react": "npm run build --workspace @personal-ds/react",
+    "dev:react-preview": "npm run dev --workspace @personal-ds/react-preview",
+    "build:react-preview": "npm run build --workspace @personal-ds/react-preview"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ]
+}

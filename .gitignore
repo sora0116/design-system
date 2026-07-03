@@ -1,0 +1,14 @@
+node_modules/
+
+dist/
+packages/*/dist/
+apps/*/dist/
+
+*.tgz
+
+.DS_Store
+Thumbs.db
+
+.vite/
+.vite-temp/
+npm-debug.log*

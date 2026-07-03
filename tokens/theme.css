@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap");
+@import "./variables.css";
+
+:root {
+  color: var(--ds-color-text-default);
+  background: var(--ds-color-surface-base);
+  font-family: var(--ds-font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ds-color-text-default);
+  background: var(--ds-color-surface-base);
+  font-family: var(--ds-font-sans);
+  line-height: var(--ds-line-body);
+}
+
+a {
+  color: var(--ds-color-accent-brand);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.14em;
+}
+
+code,
+pre {
+  font-family: var(--ds-font-mono);
+}
